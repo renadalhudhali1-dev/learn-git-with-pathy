@@ -1,0 +1,7 @@
+Goals
+
+- I learned how to create a Git repository.
+- I learned how to create branches.
+- I learned how to add and commit files.
+- I learned how to connect Git to GitHub.
+- I learned how to push a project to GitHub.
